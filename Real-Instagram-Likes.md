@@ -1,0 +1,3 @@
+A single user on Instagram can follow up to 7500 other users and view their content on mobile devices and on desktop computers. In fact, 22% of the users login at least once a day, 38% check their Instagram more than once a day, [peterlikes.com](https://peterlikes.com) and on average, people spend a total of 53 minutes on the platform every day.
+
+Instagram users upload an average of 95 million monthly posts (videos and photos), and an average of 400 million stories. There are over 282 million selfies posted on the platform so far and the most popular filters used are Clarendon, Gingham and Juno/Lark. It’s no wonder one of the most commonly asked questions is “How to get more likes on Instagram?”
